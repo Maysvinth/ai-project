@@ -1,0 +1,6 @@
+google-genai
+sounddevice
+numpy
+python-dotenv
+colorama
+pyautogui
